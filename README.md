@@ -29,6 +29,31 @@ English · [简体中文](README.zh-CN.md)
 
 ---
 
+## Rust Host & Vietnamese (`vi-VN`) Edition
+
+Forked from [`yuhuan-dev/antigravity-usage-monitor`](https://github.com/yuhuan-dev/antigravity-usage-monitor) (GPLv3) with:
+
+- **Native Rust MCP Host & Supervisor (`rust/app` / `usage-monitor-host`):**
+  - Replaces the persistent `node mcp-entry.mjs` process with a **~2.39 MB** native Rust binary (`rust/mcp-entry-rs` + `rust/app`).
+  - Direct Win32 API ancestor-process inspection (`CreateToolhelp32Snapshot` + `NtQueryInformationProcess`) without spawning `powershell.exe`.
+  - Event-driven `Condvar` shutdown signaling (0% idle CPU, ~55.1 ms min cold MCP `initialize` + `tools/list` vs ~123.5 ms in Node.js).
+- **Full Vietnamese (`vi-VN`) Localization:**
+  - Complete 1,240-key Vietnamese UI translation (`sidecars/panel/src/i18n/vi-VN.js`), date/weekday formatters, CLI statusLine labels, and standalone/OAuth pages.
+
+<p align="center">
+  <img src="assets/preview-vi.png" alt="Antigravity Usage Monitor Vietnamese UI Preview" width="760" />
+</p>
+
+### Building the Rust Host
+
+```powershell
+cargo build --release --manifest-path rust/app/Cargo.toml
+```
+
+Then point `mcp_config.json` to `${PLUGIN_ROOT}/bin/usage-monitor-host.exe` (`args: ["mcp"]`).
+
+---
+
 ## Features
 
 - **Live Metrics & Customizable Layout**: Tracks output speed (`tok/s`), time-to-first-token (`TTFT`), session average speed, step/session USD cost, cache hit rate, tightest remaining quota, and session tokens. You can choose and reorder the overview metric cards (4 shown by default out of 9 options) and section blocks.

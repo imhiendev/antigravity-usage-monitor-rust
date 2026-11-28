@@ -1,0 +1,102 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "C:\\Users\\ADMIN\\Downloads\\antigravity-usage-monitor",
+  "unit": "sidecars/panel/cli-statusline.mjs",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "cli-statusline-rs",
+  "exports": [
+    {
+      "name": "resolveCliLocalSessionMetrics",
+      "file": "sidecars/panel/cli-statusline.mjs",
+      "line": 206,
+      "params": [
+        {
+          "name": "arg0",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseCliStatusLineArgs",
+      "file": "sidecars/panel/cli-statusline.mjs",
+      "line": 799,
+      "params": [
+        {
+          "name": "argv",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "buildPersistableStatusLineFlags",
+      "file": "sidecars/panel/cli-statusline.mjs",
+      "line": 845,
+      "params": [
+        {
+          "name": "parsed",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "buildMergedCliCapsuleContext",
+      "file": "sidecars/panel/cli-statusline.mjs",
+      "line": 887,
+      "params": [
+        {
+          "name": "arg0",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "runCliStatusLineMain",
+      "file": "sidecars/panel/cli-statusline.mjs",
+      "line": 1048,
+      "params": [
+        {
+          "name": "argv",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -1,0 +1,338 @@
+{"fn":"readMcpServerVersion","args":[],"ok":"1.5.6"}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"İstanbul"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,".leading:"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"ns:key.path"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"a.b.c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"a😀b😀c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"a.b.c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"./x/**/*.json"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,""],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"{name} has {count} itemsa"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1]],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"İstanbulhello"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"abcHello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"hello"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"key_name-1"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"Hello World{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,".leading"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"straße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"hello worldsrc/a/b.ts"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"a:b:c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"a.b.c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"日本語のテキスト"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"hello worldtrailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"ns:key.path"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"ns:key.path"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"src/a/b.ts"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"ΣΊΣΥΦΟΣ"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[]],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"a"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"key_name-1ünïcödé"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"é"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],".leading"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["IN","trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"straße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"key_name-1"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"a.b.c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"line1\nline2abc"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"日本語のテキスト"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"ab.leading"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"😀tab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","hello world"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"src/a/b.ts  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"tab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"a😀b😀c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"﻿boma..b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","x"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","ΣΊΣΥΦΟΣ"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"{name} has {count} itemsa..b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"ünïcödé"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"a..btab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},".leading"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"é"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"a..b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","İstanbul"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},":"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"abc"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"aa..b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"tab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"😀"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"ns:key.path"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"straße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","é"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"éns:key.path"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"straße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},""],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"emoji 👍🏽 mix"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","src/a/b.ts"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"ΣΊΣΥΦΟΣ"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"😀"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,""],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"é"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"HELLO"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"a..bhello"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"./x/**/*.jsonab"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"a:b:chello"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"😀"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],":"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"😀"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","﻿bom"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"😀{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"a"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"😀"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"  padded  日本語のテキスト"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"src/a/b.ts"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","emoji 👍🏽 mix"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"İstanbul日本語のテキスト"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"a😀b😀cΣΊΣΥΦΟΣ"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","abc:"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"emoji 👍🏽 mixtab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"﻿bom"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"tab\tseparated  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","﻿bom:"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"key_name-1"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"helloemoji 👍🏽 mix"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],":"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"straße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"line1\nline2a:b:c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"ΣΊΣΥΦΟΣ"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"a..b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"日本語のテキスト"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"trailing.Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"./x/**/*.json{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["D ","﻿bom  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"ab"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"tab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"﻿bom"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x",{"$undefined":true}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"﻿bomtrailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"a😀b😀c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"key_name-1"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"src/a/b.ts"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,":"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"tab\tseparatedstraße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"a..b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"emoji 👍🏽 mix"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"src/a/b.tsa:b:c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"straßea..b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"ünïcödé"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"abünïcödé"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"hello world"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","HELLO"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"ΣΊΣΥΦΟΣ"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"﻿bomhello"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","ab"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"ab"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],".leading"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{}],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","  padded  "],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"a.b.c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"ünïcödéΣΊΣΥΦΟΣ"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"HELLO"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","ünïcödé"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"tab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":{"b":"c"}},"😀abc"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"./x/**/*.json"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"HELLO"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"line1\nline2"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"ab"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"日本語のテキスト"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"key_name-1"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":["x","tab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"é"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"{name} has {count} items"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"a:b:c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"aba:b:c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[true,"tab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},"日本語のテキスト"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"./x/**/*.jsona😀b😀c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[" Wo","Hello World"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],""],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"emoji 👍🏽 mix"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"straße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],""],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[["a",1],"hello"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"abc"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"ns:key.path"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"a:b:c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[0,"ab"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"ünïcödétab\tseparated"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"a":"b"},":a.b.c"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[],"ünïcödé"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"./x/**/*.jsonkey_name-1"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{},"line1\nline2"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"İstanbul"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"  padded  key_name-1"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[[3,1,2],"trailing."],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"héllo wörld"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"👍🏽 thumbs"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"日本語"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,""],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"straße"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"ılık ırmak"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"👨‍👩‍👧 family"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"a b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"a😀b"],"ok":null}
+{"fn":"handleMcpJsonRpcMessage","args":[null,"﻿bom"],"ok":null}
+{"fn":"isOneShotCliParentCommand","args":["x"],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[0],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[[]],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[true],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[null],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[{"a":{"b":"c"}}],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[{"a":"b"}],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[["a",1]],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[{}],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":false}
+{"fn":"isOneShotCliParentCommand","args":[[3,1,2]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[[],0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":[],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],0],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,true],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},[]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"$undefined":true},{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[0,["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x",{}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[true,"x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{},["a",1]],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],{"a":{"b":"c"}}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[null,{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"},null],"error":"Cannot read properties of null (reading 'platform')"}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x","x"],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[{"a":"b"}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":[["a",1],{"$undefined":true}],"ok":false}
+{"fn":"shouldSkipDaemonForParentProcess","args":["x","X"],"ok":false}

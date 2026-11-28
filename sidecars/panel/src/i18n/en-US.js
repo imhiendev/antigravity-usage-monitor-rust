@@ -738,6 +738,7 @@ export const I18N_MESSAGES_EN_US = Object.freeze({
   'settings.gen.langKo': '한국어',
   'settings.gen.langDe': 'Deutsch',
   'settings.gen.langFr': 'Français',
+  'settings.gen.langVi': 'Tiếng Việt',
   'settings.gen.langAuto': 'Follow System',
   'settings.gen.currencyLabel': 'Display Currency',
   'settings.gen.currencyAuto': 'Follow UI Language ({code} {symbol})',

@@ -1,0 +1,89 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "C:\\Users\\ADMIN\\Downloads\\antigravity-usage-monitor",
+  "unit": "sidecars/panel/mcp-entry.mjs",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "mcp-entry-rs",
+  "exports": [
+    {
+      "name": "readMcpServerVersion",
+      "file": "sidecars/panel/mcp-entry.mjs",
+      "line": 30,
+      "params": [],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "handleMcpJsonRpcMessage",
+      "file": "sidecars/panel/mcp-entry.mjs",
+      "line": 51,
+      "params": [
+        {
+          "name": "msg",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "serverVersion",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isOneShotCliParentCommand",
+      "file": "sidecars/panel/mcp-entry.mjs",
+      "line": 119,
+      "params": [
+        {
+          "name": "cmdLine",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "shouldSkipDaemonForParentProcess",
+      "file": "sidecars/panel/mcp-entry.mjs",
+      "line": 263,
+      "params": [
+        {
+          "name": "ppid",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        },
+        {
+          "name": "options",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

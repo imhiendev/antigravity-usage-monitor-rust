@@ -1,0 +1,23 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "C:\\Users\\ADMIN\\Downloads\\antigravity-usage-monitor",
+  "unit": "sidecars/panel/bridge-daemon.mjs",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "bridge-daemon-rs",
+  "exports": [
+    {
+      "name": "startBridgeDaemon",
+      "file": "sidecars/panel/bridge-daemon.mjs",
+      "line": 15,
+      "params": [],
+      "returns": "unknown",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

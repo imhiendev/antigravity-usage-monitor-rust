@@ -168,6 +168,15 @@ const STANDALONE_LOCALE_COPY = Object.freeze({
     placeholder: 'Saisir la clé d’accès --token',
     submit: 'Vérifier et ouvrir le moniteur',
   },
+  'vi-VN': {
+    htmlLang: 'vi-VN',
+    title: 'Giám sát Sử dụng & Tốc độ',
+    authTitle: 'Giám sát Sử dụng & Tốc độ · Xác minh truy cập',
+    desc: 'Trình giám sát độc lập này đang bật bảo vệ bằng access token. Hãy nhập token để tiếp tục.',
+    err: 'Access token không hợp lệ. Vui lòng kiểm tra và nhập lại.',
+    placeholder: 'Nhập khóa truy cập --token',
+    submit: 'Xác minh và mở trình giám sát',
+  },
 });
 
 export function resolveStandaloneRequestLocale(req, settingsLanguage = 'auto') {

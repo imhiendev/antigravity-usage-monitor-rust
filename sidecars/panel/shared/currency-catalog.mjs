@@ -20,6 +20,7 @@ export const LOCALE_DEFAULT_CURRENCY = Object.freeze({
   'ko-KR': 'KRW',
   'de-DE': 'EUR',
   'fr-FR': 'EUR',
+  'vi-VN': 'USD',
 });
 
 export const CURRENCY_CATALOG = Object.freeze({

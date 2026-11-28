@@ -51,6 +51,7 @@ function getLanguageOptions() {
     { value: 'ko-KR', label: t('settings.gen.langKo') },
     { value: 'de-DE', label: t('settings.gen.langDe') },
     { value: 'fr-FR', label: t('settings.gen.langFr') },
+    { value: 'vi-VN', label: t('settings.gen.langVi') },
   ];
 }
 

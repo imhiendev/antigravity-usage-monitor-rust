@@ -738,6 +738,7 @@ export const I18N_MESSAGES_ZH_CN = Object.freeze({
   'settings.gen.langKo': '한국어',
   'settings.gen.langDe': 'Deutsch',
   'settings.gen.langFr': 'Français',
+  'settings.gen.langVi': 'Tiếng Việt',
   'settings.gen.langAuto': '跟随系统',
   'settings.gen.currencyLabel': '参考货币',
   'settings.gen.currencyAuto': '跟随界面语言（{code} {symbol}）',

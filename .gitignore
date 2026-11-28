@@ -15,3 +15,4 @@ host-i18n/.tmp-*.json
 rust/**/target/
 *.node
 *.exe
+!bin/usage-monitor-host.exe

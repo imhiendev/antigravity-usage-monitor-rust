@@ -6,11 +6,38 @@
 
 Lightweight fork of [**yuhuan-dev/antigravity-usage-monitor**](https://github.com/yuhuan-dev/antigravity-usage-monitor) featuring a **pure Rust MCP host/supervisor** and **full Vietnamese (`vi-VN`) localization** for Google Antigravity 2.0, Antigravity IDE, and Antigravity CLI.
 
+[![Release](https://img.shields.io/github/v/release/imhiendev/antigravity-usage-monitor-rust?style=flat-square&color=2A5E76)](https://github.com/imhiendev/antigravity-usage-monitor-rust/releases/latest)
 [![License: GPLv3](https://img.shields.io/badge/license-GPLv3-blue?style=flat-square)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.100%2B-orange?style=flat-square)](rust/app/Cargo.toml)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-6366f1?style=flat-square)](#build--install)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-6366f1?style=flat-square)](#quick-install-no-build-required)
 
 </div>
+
+---
+
+## Quick Install (No Build Required)
+
+### Option 1: Download Prebuilt Release (Fastest)
+
+1. Download `antigravity-usage-monitor-rust-v1.5.6-win-x64.zip` from [**Latest Release**](https://github.com/imhiendev/antigravity-usage-monitor-rust/releases/latest).
+2. Extract it straight into your Antigravity plugins folder:
+   ```text
+   %USERPROFILE%\.gemini\config\plugins\antigravity-usage-monitor
+   ```
+   *(Make sure `plugin.json`, `mcp_config.json`, and `bin\usage-monitor-host.exe` are directly inside that folder.)*
+3. **Restart Antigravity**.
+
+### Option 2: Git Clone → Export Straight to `.gemini`
+
+```powershell
+git clone https://github.com/imhiendev/antigravity-usage-monitor-rust.git
+cd antigravity-usage-monitor-rust
+.\install.ps1
+```
+
+`install.ps1` copies the prebuilt Rust binary (`bin\usage-monitor-host.exe`) and plugin files directly into `%USERPROFILE%\.gemini\config\plugins\antigravity-usage-monitor` and configures `mcp_config.json` automatically. **Restart Antigravity** and it works immediately — no Rust or Node build step needed.
+
+To switch the UI to Vietnamese: open **Controls → General → Language → Tiếng Việt** (or **Follow System**).
 
 ---
 
@@ -23,7 +50,6 @@ Lightweight fork of [**yuhuan-dev/antigravity-usage-monitor**](https://github.co
   - Core MCP logic verified against the JS reference (`338/338` cases passing).
 - **Full Vietnamese (`vi-VN`) Localization:**
   - Complete 1,240-key UI translation ([`vi-VN.js`](sidecars/panel/src/i18n/vi-VN.js)), Vietnamese date/weekday formatters, CLI `statusLine` labels, OAuth login callback, and standalone auth page.
-  - Selectable directly in **Controls → General → Language → Tiếng Việt** (or **Follow System** on `vi-VN` locales).
 
 ---
 
@@ -35,40 +61,16 @@ Lightweight fork of [**yuhuan-dev/antigravity-usage-monitor**](https://github.co
 
 ---
 
-## Build & Install
-
-### 1. Build the Rust Host Binary
+## Build from Source (Optional)
 
 ```powershell
+# Rust MCP host binary
 cargo test --manifest-path rust/app/Cargo.toml
 cargo build --release --manifest-path rust/app/Cargo.toml
-```
 
-Output binary: `rust/app/target/release/usage-monitor-host.exe`
-
-### 2. Rebuild Frontend Bundle (Optional, if editing UI/i18n)
-
-```powershell
+# Frontend bundle (if editing UI/i18n)
 cd sidecars/panel
 node scripts/build-bundle.mjs
-```
-
-### 3. Install as an Antigravity Plugin
-
-Copy the plugin files (along with `bin/usage-monitor-host.exe`) into your Antigravity plugins directory (e.g. `~/.gemini/config/plugins/antigravity-usage-monitor`) and set `mcp_config.json` to launch the Rust binary directly:
-
-```json
-{
-  "mcpServers": {
-    "host": {
-      "command": "${PLUGIN_ROOT}/bin/usage-monitor-host.exe",
-      "args": ["mcp"],
-      "env": {
-        "USAGE_MONITOR_PLUGIN_DATA": "${PLUGIN_DATA}"
-      }
-    }
-  }
-}
 ```
 
 ---
